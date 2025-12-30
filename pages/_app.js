@@ -1,5 +1,9 @@
-import '../global.css'
+import UrlConverter from "../components/UrlToContextApp";
 
-export default function MyApp({ Component, pageProps }) {
-  return <Component {...pageProps} />
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-slate-50">
+      <UrlConverter />
+    </main>
+  );
 }
